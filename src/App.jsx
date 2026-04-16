@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
 import axios from "axios";
 import ClienteForm from "./components/ClienteForm";
+import VehiculoForm from "./components/VehiculoForm";
 import "./App.css";
 
 function App() {
@@ -103,6 +104,11 @@ function App() {
         <div className="tab-content active">
           <div className="section-header">
             <h2><i className="fas fa-list"></i> Vehículos Registrados</h2>
+          </div>
+
+          {/* AQUÍ AGREGAS EL NUEVO FORMULARIO */}
+          <div style={{ marginBottom: "30px" }}>
+            <VehiculoForm />
           </div>
 
           <div className="table-container">
